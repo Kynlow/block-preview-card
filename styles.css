@@ -1,0 +1,57 @@
+body {
+	background-color: #f5d14e;
+	font-family: figtree;
+}
+.card {
+	background-color: white;
+	margin: 0;
+	max-width: 384px;
+	padding: 20px;
+	border-radius: 20px;
+	border: solid 1px black;
+	box-shadow: 10px 10px black;
+}
+.img1 {
+	width: 100%;
+	border-radius: 10px;
+	padding-bottom: 20px;
+}
+
+.learning {
+	background-color: #f5d14e;
+	width: max-content;
+	padding: 5px;
+	border-radius: 4px;
+	font-weight: bold;
+	margin-bottom: 15px;
+}
+.date {
+	font-weight: 500;
+	margin-bottom: 15px;
+}
+h1 {
+	margin: 0px 0px 15px 0px;
+	font-weight: 800;
+}
+h1:hover {
+	color: #f4d04e;
+}
+.description {
+	color: #7f7f7f;
+	margin-bottom: 15px;
+}
+.auteur {
+	height: 40px;
+}
+.img2 {
+	display: inline;
+	width: 32px;
+	height: 32px;
+	object-fit: cover;
+	border-radius: 999px;
+}
+.nom {
+	display: inline;
+	font-weight: 800;
+	margin: 10px 0px 10px 0px;
+}
